@@ -8,7 +8,11 @@ A. Self-service raw data exploration: You can explore and analyze CAST raw data 
 B. Business intelligence on CAST analytics:  Specialized ANSI SQL extensions allow for instant flattening and native querying of even the most complex nested data. You can perform secure, concurrent, low latency SQL analytics your IT data. You can do instant joins across CAST and your own data to create blended data report and dashboard that highlight correlation and interdependency between CAST analytics and your own business and operational metrics.
 
 ## 1.1 Release History
-6.4.0
+| Version  | Author | Description |
+| ----- | -------------------- | --------- |
+| 3.0.0 | Marco Marciano | Initial Version |
+| 6.4.0 | Yun Liu | Second Version |
+|  |  |  | 
 
 # 2. Compatilibility
 ## 2.1. CAST AIP Compatibility
