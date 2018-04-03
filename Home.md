@@ -24,9 +24,9 @@ Oracle JDK 7
 # 3. Installation Instructions
 3.1. Unzip AAR_INSTALL_v6.4.zip
 3.2. Edit AAR_Installation_Pkg_v6.4\config.bat accordingly
-https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/config.png
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/config.png)
 
 3.3. Start Drill
-https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/sqlline1.png
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/sqlline1.png)
 
 3.4. Run setup_.bat
