@@ -7,7 +7,7 @@ AAR supports:
 A. Self-service raw data exploration: You can explore and analyze CAST raw data sets of any complexity as they are produced, using familiar BI tools. You can now use SQL to natively query and manipulate complex/semi-structured CAST Rest API JSON data. Blend Rest API query with traditional CAST storage and dashboard services SQL query to gain new insights and more effectively determine what is useful and what is not, without spending lots of IT cycle.
 B. Business intelligence on CAST analytics:  Specialized ANSI SQL extensions allow for instant flattening and native querying of even the most complex nested data. You can perform secure, concurrent, low latency SQL analytics your IT data. You can do instant joins across CAST and your own data to create blended data report and dashboard that highlight correlation and interdependency between CAST analytics and your own business and operational metrics.
 
-## 1.1 Release History
+# Release History
 | Version  | Author | Description |
 | ----- | -------------------- | --------- |
 | 3.0.0 | Marco Marciano | Initial Version |
