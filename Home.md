@@ -9,6 +9,7 @@ B. Business intelligence on CAST analytics:  Specialized ANSI SQL extensions all
 
 
 ## 1.1 Release History
+6.4.0
 
 # Compatilibility
 ## CAST AIP Compatibility
@@ -24,3 +25,5 @@ Oracle JDK 7
 # Installation Instructions
 1. Unzip AAR_INSTALL_v6.4.zip
 2. Edit AAR_Installation_Pkg_v6.4\config.bat according
+3. Start Drill
+4. Run setup_.bat
