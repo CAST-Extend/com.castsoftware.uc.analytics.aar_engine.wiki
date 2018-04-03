@@ -1,6 +1,6 @@
 Welcome to the com.castsoftware.uc.analytics.aar_engine wiki!
 
-# 1.Description
+# 1. Description
 AAR solution is built upon Apache Drill and is fundamentally a query engine that supports a variety of NoSQL databases and file systems, including HBase, MongoDB, Amazon S3, Azure Blob Storage, Google Cloud Storage, Swift, NAS and local files. A single query can join data from multiple data stores. For example, you can join CAST Rest API JSON response, to text file output to a psql query to a Central Schema to a user profile collection in MongoDB.
 Leveraging Drill JSON data model AAR support queries on complex/nested data as well as rapidly evolving structures. AAR/Drill provides intuitive extensions to SQL so that you can easily query complex data.
 AAR supports:
