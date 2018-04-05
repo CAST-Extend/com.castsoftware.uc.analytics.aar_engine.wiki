@@ -27,13 +27,13 @@ Apache Drill" version="1.12"
 Oracle JDK 7
 
 # 3. Installation Instructions
-1. Edit AAR_Installation_Pkg_v6.4.1\config.bat accordingly
-![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/config.png)
-
-2. Start Drill using below command: Navigate to AAR_INSTALL_v6.4.1\apache-drill-1.12.0\bin
+1. Start Drill using below command: Navigate to AAR_INSTALL_v6.4.1\apache-drill-1.12.0\bin
 sqlline -u "jdbc:drill:zk=local"
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/sqlline1.png)
 
-3. Run setup_.bat
+2. Edit AAR_Installation_Pkg_v6.4.1\config.bat accordingly
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/config.png)
+
+3. Run AAR_Installation_Pkg_v6.4.1\setup_.bat
 
 4. Verify if AAR is available at the designated folder
