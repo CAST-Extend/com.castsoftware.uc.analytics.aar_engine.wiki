@@ -16,7 +16,8 @@ B. Business intelligence on CAST analytics:  Specialized ANSI SQL extensions all
 
 # 2. Compatilibility
 ## 2.1. CAST AIP Compatibility
-The following table gives the list of CAST AIP configurations where the Extension has been implemented:
+The following gives the list of CAST AIP configurations where the Extension has been implemented:
+
 CAST AIP Release: 7.3.6 or better
 CAST AIP Release: 8.1.0 or better preferred
 
