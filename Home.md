@@ -35,3 +35,5 @@ sqlline -u "jdbc:drill:zk=local"
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/sqlline1.png)
 
 3. Run setup_.bat
+
+4. Verify if AAR is available at the designated folder
