@@ -30,7 +30,8 @@ Oracle JDK 7
 1. Edit AAR_Installation_Pkg_v6.4.1\config.bat accordingly
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/config.png)
 
-2. Start Drill
+2. Start Drill using below command: Navigate to AAR_INSTALL_v6.4.1\apache-drill-1.12.0\bin
+sqlline -u "jdbc:drill:zk=local"
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/sqlline1.png)
 
 3. Run setup_.bat
