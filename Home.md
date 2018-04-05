@@ -27,10 +27,10 @@ Apache Drill" version="1.12"
 Oracle JDK 7
 
 # 3. Installation Instructions
-## Edit AAR_Installation_Pkg_v6.4.1\config.bat accordingly
+1. Edit AAR_Installation_Pkg_v6.4.1\config.bat accordingly
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/config.png)
 
-## Start Drill
+2. Start Drill
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/sqlline1.png)
 
-## Run setup_.bat
+3. Run setup_.bat
