@@ -13,12 +13,12 @@ B. Business intelligence on CAST analytics:  Specialized ANSI SQL extensions all
 | 3.0.0 | Marco Marciano | Initial Version |
 | 6.4.0 | Yun Liu | Second Version |
 | 6.4.1 | Yun Liu | Updated for Datapond compatibility | 
+| 6.5.0 | Yun Liu | Updated for field consistency and latest version of DataPond compatibility | 
 
 # 2. Compatilibility
 ## 2.1. CAST AIP Compatibility
 The following gives the list of CAST AIP configurations where the Extension has been implemented:
 
-CAST AIP Release: 7.3.6 or better
 CAST AIP Release: 8.1.0 or better preferred
 
 ## 2.2. Other Technology Compatibility
