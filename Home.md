@@ -39,3 +39,5 @@ sqlline -u "jdbc:drill:zk=local"
 3. Run AAR_Installation_Pkg_v6.4.1\setup.bat
 
 4. Verify if AAR is available at the designated folder
+
+5. Install MapRDrillODBC.msi. Depending on the system type and reporting tool, pick the version accordingly. For example, if Excel is 32bit, and the system is 64bit, both 32bit and 64bit MapR ODBC Drivers will need to be installed.
