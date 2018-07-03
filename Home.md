@@ -46,9 +46,6 @@ sqlline -u "jdbc:drill:zk=local"
 3.6. Most views have been updated automatically (check Inputs folder). Views that start with "CUSTOM" need to be modified to reflect your portfolio data. For example, if you want to extract a list of action plans and exclusions, do the following:
 
 ##### 3.6.1 Edit AAR\Automation\Get_CSS_Batch\app_prefix.txt, replace 'webgoat' with list of schema prefix (without "_central")
-
-3.6.2 Run get_action_plans.bat and/or get_exclusions.bat (do the same for dlm, lego reports if needed)
-
-3.6.3 Run AAR\Automation\runCSSquery.bat
-
-3.6.4 Check if AAR\Inputs has CSS_action_plans.sql.psv and/or CSS_exclusions.sql.psv.
+##### 3.6.2 Run get_action_plans.bat and/or get_exclusions.bat (do the same for dlm, lego reports if needed)
+##### 3.6.3 Run AAR\Automation\runCSSquery.bat
+##### 3.6.4 Check if AAR\Inputs has CSS_action_plans.sql.psv and/or CSS_exclusions.sql.psv.
