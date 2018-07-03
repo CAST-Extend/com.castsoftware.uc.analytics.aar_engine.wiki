@@ -14,6 +14,7 @@ B. Business intelligence on CAST analytics:  Specialized ANSI SQL extensions all
 | 6.4.0 | Yun Liu | Second Version |
 | 6.4.1 | Yun Liu | Updated for Datapond compatibility | 
 | 6.5.0 | Yun Liu | Updated for field consistency and latest version of DataPond compatibility | 
+| 6.5.1 | Yun Liu | Bug fix | 
 
 # 2. Compatilibility
 ## 2.1. CAST AIP Compatibility
