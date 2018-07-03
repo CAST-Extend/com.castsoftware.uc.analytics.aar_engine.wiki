@@ -35,7 +35,7 @@ sqlline -u "jdbc:drill:zk=local"
 
 2. Edit AAR_Installation_Pkg_v6.4.1\config.bat accordingly
 
-![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/master/config.png)
+![](https://github.com/CAST-Extend/com.castsoftware.uc.analytics.aar_engine/blob/master/config.PNG)
 
 3. Run AAR_Installation_Pkg_v6.4.1\setup.bat
 
