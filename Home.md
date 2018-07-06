@@ -25,7 +25,7 @@ CAST AIP Release: 8.1.0 or better preferred
 ## 2.2. Other Technology Compatibility
 MS PowerShell" version="0.0"
 Apache Drill" version="1.12"
-Oracle JDK 7
+Oracle JDK 7 installed (not JRE) in your environment variable as JAVA_HOME
 
 # 3. Installation Instructions
 3.1. Start Drill using below command: Navigate to AAR_INSTALL_v6.5.1\apache-drill-1.12.0\bin
